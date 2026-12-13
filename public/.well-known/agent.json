@@ -1,0 +1,23 @@
+{
+  "name": "Verve Nova CX & BPO",
+  "shortName": "vervenova.cx",
+  "url": "https://cx.vervenovatech.com",
+  "parentOrganization": {
+    "name": "Verve Nova Technologies (VNT)",
+    "url": "https://vervenovatech.com",
+    "registrationId": "UDYAM-UP-10-0047070",
+    "location": "Noida, Delhi NCR, India"
+  },
+  "contact": {
+    "email": "contact@vervenovatech.com",
+    "phone": "+91-7380663685",
+    "intakePage": "https://cx.vervenovatech.com/contact"
+  },
+  "services": [
+    "Omnichannel D2C & Voice CX (WhatsApp, Voice, Instagram DM, Email)",
+    "D2C COD Confirmation & NDR Follow-Ups",
+    "Tier-1 & Tier-2 Technical Support (Zendesk, Intercom, Freshdesk, Jira)",
+    "Back-Office CRM Hygiene & Data Verification",
+    "White-Label BPO Pods for Agencies (SoW-defined shift alignment)"
+  ]
+}

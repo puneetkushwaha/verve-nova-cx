@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #fafafc;
+  --bg-dark: #0d0d10;
+  --ink-primary: #111114;
+  --ink-muted: #686a73;
+  --vnt-azure: #0088ff;
+  --vnt-blue: #2563eb;
+  --vnt-violet: #7c3aed;
+  --pill-surface: rgba(235, 236, 244, 0.78);
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+}
+
+/* Verve Nova Logo Gradient Pill CTA (Azure Blue -> Royal Blue -> Electric Violet) */
+.btn-cobalt {
+  background: linear-gradient(135deg, #008cff 0%, #2563eb 48%, #7c3aed 100%);
+  background-size: 160% 160%;
+  background-position: 0% 50%;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.28) inset,
+    0 10px 26px -6px rgba(59, 91, 245, 0.48);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    background-position 0.45s ease,
+    filter 0.25s ease;
+}
+
+.btn-cobalt:hover {
+  transform: translateY(-1.5px) scale(1.015);
+  background-position: 100% 50%;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.34) inset,
+    0 16px 34px -4px rgba(124, 58, 237, 0.52);
+  filter: brightness(1.05);
+}
+
+.btn-cobalt:active {
+  transform: translateY(0px) scale(0.99);
+}
+
+/* Microdose-style "MOST POPULAR" Animated Outer Gradient Ring tuned to Verve Nova Logo Colors */
+@keyframes borderFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.microdose-popular-ring {
+  position: relative;
+  border-radius: 26px;
+  padding: 2px;
+  background: linear-gradient(
+    135deg,
+    #0099ff 0%,
+    #3b82f6 35%,
+    #7c3aed 70%,
+    #0099ff 100%
+  );
+  background-size: 220% 220%;
+  animation: borderFlow 7s ease infinite;
+  box-shadow:
+    0 24px 60px -18px rgba(37, 99, 235, 0.26),
+    0 18px 50px -20px rgba(124, 58, 237, 0.24);
+}
+
+.microdose-popular-inner {
+  border-radius: 24px;
+  background: #ffffff;
+}
+
+/* Microdose ethereal ambient hero & pricing mesh with slow organic drift */
+@keyframes meshBreath {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(1.5%, -1.5%, 0) scale(1.03);
+  }
+}
+
+.microdose-mesh {
+  background-color: #fafafc;
+  background-image:
+    radial-gradient(
+      52% 48% at 10% 18%,
+      rgba(0, 153, 255, 0.21) 0%,
+      rgba(59, 130, 246, 0.1) 46%,
+      transparent 78%
+    ),
+    radial-gradient(
+      50% 46% at 92% 14%,
+      rgba(124, 58, 237, 0.22) 0%,
+      rgba(139, 92, 246, 0.11) 48%,
+      transparent 76%
+    ),
+    radial-gradient(
+      42% 38% at 50% 34%,
+      rgba(99, 102, 241, 0.09) 0%,
+      transparent 74%
+    );
+}
+
+.microdose-mesh-glow {
+  animation: meshBreath 14s ease-in-out infinite;
+}
