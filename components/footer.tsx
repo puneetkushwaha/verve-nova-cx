@@ -128,15 +128,21 @@ export function Footer() {
 
           <div>
             <h3 className="text-xs font-medium tracking-wider text-white/45 uppercase">
-              Contact
+              Contact &amp; Desks
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/75">
-              <li>
-                <a href={`mailto:${PARENT_BRAND.email}`} className="hover:text-white">
-                  {PARENT_BRAND.email}
-                </a>
-              </li>
-              <li>
+            <ul className="mt-4 space-y-2 text-sm text-white/75">
+              {PARENT_BRAND.departmentEmails.map((item) => (
+                <li
+                  key={item.email}
+                  className="flex items-center justify-between gap-2 text-[13px]"
+                >
+                  <span className="text-[11px] text-white/40">{item.role}</span>
+                  <a href={`mailto:${item.email}`} className="hover:text-white">
+                    {item.email}
+                  </a>
+                </li>
+              ))}
+              <li className="pt-2">
                 <a href={PARENT_BRAND.phoneHref} className="hover:text-white">
                   {PARENT_BRAND.phone}
                 </a>

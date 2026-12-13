@@ -36,7 +36,7 @@ export async function POST(req: Request) {
         },
       });
 
-      const recipient = process.env.SMTP_TO || smtpUser;
+      const recipient = process.env.SMTP_TO || "cx@vervenovatech.com";
 
       await transporter.sendMail({
         from: `"Verve Nova CX" <${smtpUser}>`,
@@ -63,6 +63,7 @@ export async function POST(req: Request) {
         await transporter.sendMail({
           from: `"Verve Nova CX" <${smtpUser}>`,
           to: email,
+          replyTo: "cx@vervenovatech.com",
           subject: "Inquiry Received — Verve Nova CX & BPO",
           text: [
             `Hi ${name},`,

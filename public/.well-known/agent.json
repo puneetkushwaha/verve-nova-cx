@@ -9,7 +9,11 @@
     "location": "Noida, Delhi NCR, India"
   },
   "contact": {
-    "email": "contact@vervenovatech.com",
+    "email": "cx@vervenovatech.com",
+    "salesEmail": "sales@vervenovatech.com",
+    "supportEmail": "support@vervenovatech.com",
+    "careersEmail": "careers@vervenovatech.com",
+    "founderEmail": "founder@vervenovatech.com",
     "phone": "+91-7380663685",
     "intakePage": "https://cx.vervenovatech.com/contact"
   },

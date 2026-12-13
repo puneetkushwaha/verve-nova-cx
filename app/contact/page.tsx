@@ -57,6 +57,24 @@ export default function ContactPage() {
                   {PARENT_BRAND.location}
                 </p>
               </div>
+
+              <div className="mt-4 rounded-2xl border border-black/[0.06] bg-white/75 p-5 backdrop-blur-sm">
+                <p className="text-[11px] font-medium tracking-widest text-[#7c7e88] uppercase">
+                  Direct Email Desks
+                </p>
+                <div className="mt-3 divide-y divide-black/[0.05]">
+                  {PARENT_BRAND.departmentEmails.map((item) => (
+                    <a
+                      key={item.email}
+                      href={`mailto:${item.email}`}
+                      className="flex items-center justify-between gap-2 py-2 text-xs text-[#4c4e57] transition-colors hover:text-[#2563eb]"
+                    >
+                      <span className="text-[#7c7e88]">{item.role}</span>
+                      <span className="font-medium text-[#111114]">{item.email}</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
             </div>
 
             <div className="lg:col-span-7">
