@@ -19,12 +19,17 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = buildMetadata({
-  title: "Verve Nova CX & BPO | Managed Customer Support, Voice, WhatsApp & Tech Pods",
-  description:
-    "Dedicated customer experience, D2C WhatsApp/Voice BPO, COD verification, and Tier-1/Tier-2 tech support pods under Verve Nova Technologies (Noida, MSME Verified).",
-  path: "/",
-});
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: "Verve Nova CX & BPO | Managed Customer Support, Voice, WhatsApp & Tech Pods",
+    description:
+      "Dedicated customer experience, D2C WhatsApp/Voice BPO, COD verification, and Tier-1/Tier-2 tech support pods under Verve Nova Technologies (Noida, MSME Verified).",
+    path: "/",
+  }),
+  verification: {
+    google: "GfKcs2U6i040Xdk3gc6yBf27eDH2FyIyiqlP4GxQgYE",
+  },
+};
 
 export default function RootLayout({
   children,
