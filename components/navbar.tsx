@@ -71,14 +71,14 @@ export function Navbar() {
         {/* Crisp Logo Lockup inside Unified Header */}
         <Link
           href="/"
-          className="inline-flex items-center gap-2.5 rounded-full py-1 pl-2 pr-3 transition-opacity hover:opacity-85"
+          className="inline-flex shrink-0 items-center gap-2.5 rounded-full py-1 pl-2 pr-1 transition-opacity hover:opacity-85 md:pr-3"
         >
           <img
             src="/vnt-logo.png"
             alt="Verve Nova CX"
             className="h-7 w-auto object-contain"
           />
-          <span className="inline-flex items-baseline text-[17px] tracking-[-0.03em]">
+          <span className="hidden items-baseline text-[17px] tracking-[-0.03em] md:inline-flex">
             <span
               className={`font-semibold transition-colors ${
                 overDark ? "text-white" : "text-[#111114]"
@@ -145,20 +145,20 @@ export function Navbar() {
         </nav>
 
         {/* Right Primary CTA + Mobile Trigger */}
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <Link
             href="/contact"
-            className="btn-cobalt inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13.5px] font-medium tracking-[-0.01em] text-white"
+            className="btn-cobalt inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2 text-[13px] font-medium tracking-[-0.01em] text-white md:px-5 md:py-2.5 md:text-[13.5px]"
           >
             <span>Get in touch</span>
-            <ArrowUpRight className="h-3.5 w-3.5 opacity-90" />
+            <ArrowUpRight className="h-3.5 w-3.5 shrink-0 opacity-90" />
           </Link>
 
           <button
             type="button"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             onClick={() => setMobileOpen((prev) => !prev)}
-            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition-colors md:hidden ${
+            className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-colors md:hidden ${
               overDark
                 ? "border-white/15 bg-white/10 text-white"
                 : "border-black/10 bg-white/90 text-[#111114]"
