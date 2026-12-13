@@ -30,6 +30,11 @@ export function buildMetadata({
     title,
     description,
     keywords: Array.from(new Set([...defaultKeywords, ...keywords])),
+    icons: {
+      icon: "/vnt-logo.png",
+      shortcut: "/vnt-logo.png",
+      apple: "/vnt-logo.png",
+    },
     alternates: {
       canonical,
     },
